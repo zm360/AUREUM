@@ -1,0 +1,5 @@
+{
+  "name": "AUREUM - Bác Sĩ Phục Hồi Nhân Phẩm Toàn Diện",
+  "description": "Chữa trị các bệnh nan y, phục hồi toàn diện sức khỏe con người dựa trên Triết Lý Năng Lượng & Mantra Ngũ Trí Như Lai.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
